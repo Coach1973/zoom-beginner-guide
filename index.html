@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一次用 Zoom？三分鐘就上手｜新手說明書</title>
+<meta name="description" content="第一次用 Zoom 的新手說明書：Zoom 是什麼、怎麼下載、怎麼加入會議、會議中六個按鈕怎麼用，全部用白話講清楚。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+body{word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+.nw{white-space:nowrap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#0b5cff;--blue-d:#0a4fd6;--blue-l:#e8f0ff;--gold:#f2a900;--gold-l:#fff4d6;--ink:#1c2733;--muted:#5a6b7c;--line:#dbe6f2;--bg:#f7fafd;--card:#fff;--red:#e5484d;--green:#1f9d55}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans TC",sans-serif;font-size:22px;line-height:1.75;color:var(--ink);background:var(--bg);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+h1,h2,h3{line-height:1.4}
+h2{font-size:40px;font-weight:900;color:var(--ink)}
+h3{font-size:26px;font-weight:700}
+p{margin:12px 0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;min-width:0}
+section{padding:72px 0}
+section[id]{scroll-margin-top:84px}
+.kicker{display:inline-block;background:var(--gold-l);color:#8a5c00;font-size:20px;font-weight:700;padding:6px 16px;border-radius:999px;margin-bottom:14px}
+.lead{font-size:24px;color:var(--muted)}
+/* 表頭 */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.head-in{max-width:1180px;margin:0 auto;padding:0 20px;height:68px;display:flex;align-items:center;gap:18px}
+.brand{font-size:26px;font-weight:900;color:var(--blue);text-decoration:none;white-space:nowrap}
+.brand b{color:var(--gold)}
+nav.mainnav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.mainnav a{font-size:20px;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:8px;white-space:nowrap}
+nav.mainnav a:hover{background:var(--blue-l);color:var(--blue)}
+.burger{display:none;margin-left:auto;background:var(--blue);color:#fff;border:0;border-radius:10px;font-size:22px;padding:8px 14px;cursor:pointer}
+/* 首屏 */
+.hero{background:linear-gradient(180deg,#e8f0ff 0%,#fff 78%);padding:64px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:56px;font-weight:900;color:var(--ink)}
+.hero h1 .hl{color:var(--blue)}
+.hero p.sub{font-size:26px;color:var(--muted);margin-top:18px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;font-size:22px;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:12px;border:0;cursor:pointer;font-family:inherit}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.gold{background:var(--gold);color:#1c2733}
+.btn.ghost{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+.btn:hover{filter:brightness(.96)}
+.hero figure{margin:0}
+.hero img{border-radius:20px;box-shadow:0 12px 32px rgba(11,92,255,.18);width:100%}
+figcaption{font-size:20px;color:var(--muted);margin-top:10px}
+.steps-mini{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.steps-mini span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:20px;font-weight:700;color:var(--blue)}
+/* 跑馬燈 */
+.marquee{background:var(--blue);overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite}
+.marquee-track span{color:#fff;font-size:22px;font-weight:700;padding:0 28px;white-space:nowrap}
+.marquee-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* 功能卡 */
+.func-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.func{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;min-width:0}
+.func .ic{font-size:40px;line-height:1}
+.func h3{margin:12px 0 6px}
+.func p{font-size:21px;color:var(--muted);margin:0}
+/* 裝置選擇器 */
+.device{margin-top:44px;background:#fff;border:2px solid var(--blue);border-radius:20px;padding:30px}
+.device h3{font-size:28px}
+.dev-btns{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.dev-btn{font-size:22px;font-weight:700;font-family:inherit;padding:14px 22px;border-radius:12px;border:2px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
+.dev-btn.on{background:var(--blue);color:#fff}
+.dev-panel{background:var(--blue-l);border-radius:14px;padding:24px;min-height:120px}
+.dev-panel p{font-size:23px;margin:0}
+.dev-panel .btn{margin-top:16px}
+/* 三步驟 */
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.step-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;min-width:0;position:relative}
+.step-no{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--gold);color:#1c2733;font-size:28px;font-weight:900}
+.step-card h3{margin:14px 0 6px}
+.step-card p{font-size:21px;color:var(--muted);margin:0}
+figure.big{margin-top:32px}
+figure.big img{border-radius:20px;width:100%;box-shadow:0 10px 28px rgba(11,92,255,.14)}
+/* 下載區 */
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+ol.bigsteps{list-style:none;counter-reset:s;margin-top:24px}
+ol.bigsteps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px 20px 84px;position:relative;margin-bottom:16px;font-size:22px}
+ol.bigsteps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:46px;height:46px;border-radius:50%;background:var(--blue);color:#fff;font-size:24px;font-weight:900;display:flex;align-items:center;justify-content:center}
+ol.bigsteps li b{color:var(--blue)}
+.note{background:var(--gold-l);border-left:6px solid var(--gold);border-radius:10px;padding:18px 22px;font-size:22px;margin-top:20px}
+.note b{color:#8a5c00}
+.dl-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.store-btn{display:inline-block;background:#111;color:#fff;text-decoration:none;font-size:22px;font-weight:700;padding:16px 26px;border-radius:12px}
+.store-btn.apple{background:#111}
+.store-btn.google{background:var(--green)}
+/* 模擬器 */
+.sim{background:#0b1e3a;border-radius:20px;padding:36px;color:#fff}
+.sim h3{color:#fff;font-size:28px}
+.sim-stage{background:#fff;color:var(--ink);border-radius:14px;padding:30px;margin-top:20px;min-height:220px}
+.sim-stage .s-no{font-size:20px;font-weight:900;color:var(--blue)}
+.sim-stage h4{font-size:30px;margin:8px 0}
+.sim-stage p{font-size:23px;color:var(--muted)}
+.sim-ctrl{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;align-items:center}
+.sim-ctrl .btn{font-size:21px}
+.sim-dots{display:flex;gap:8px;margin-left:auto}
+.sim-dots i{width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.35);display:inline-block}
+.sim-dots i.on{background:var(--gold)}
+.sim-finish{display:none;background:var(--gold-l);color:#8a5c00;border-radius:10px;padding:16px 20px;font-size:22px;font-weight:700;margin-top:18px}
+/* 會議按鈕卡 */
+.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.tool{background:#fff;border:2px solid var(--line);border-radius:16px;padding:26px;cursor:pointer;min-width:0;text-align:left;font-family:inherit}
+.tool .tic{font-size:42px;line-height:1}
+.tool h3{margin:12px 0 4px}
+.tool p{font-size:21px;color:var(--muted);margin:0}
+.tool .tip{display:none;margin-top:12px;background:var(--blue-l);border-radius:10px;padding:12px 14px;font-size:21px;color:var(--ink)}
+.tool.open{border-color:var(--blue)}
+.tool.open .tip{display:block}
+/* FAQ */
+.faq{margin-top:28px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:23px;font-weight:700;color:var(--ink);padding:22px 24px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-q .plus{font-size:30px;color:var(--blue);flex:none}
+.faq-a{display:none;padding:0 24px 22px;font-size:22px;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .plus{transform:rotate(45deg)}
+/* 安全 */
+.safe-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.safe{background:#fff;border-top:6px solid var(--red);border-radius:16px;padding:26px;min-width:0}
+.safe h3{margin-bottom:6px}
+.safe p{font-size:21px;color:var(--muted);margin:0}
+/* 段落導覽 */
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:10px}
+.dots a{width:14px;height:14px;border-radius:50%;background:#c3d4e8;display:block}
+.dots a.on{background:var(--blue)}
+/* 頁尾 */
+footer{background:#0b1e3a;color:#fff;padding:44px 0;text-align:center}
+footer p{font-size:20px;margin:8px 0}
+footer a{color:#9fc2ff}
+/* reveal */
+.reveal{transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1 !important;transform:none !important}
+@media (max-width:900px){
+  .hero-grid,.dl-grid{grid-template-columns:1fr}
+  .func-grid,.steps3,.tool-grid,.safe-grid{grid-template-columns:repeat(2,1fr)}
+  .dots{display:none}
+}
+@media (max-width:860px){
+  nav.mainnav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:12px 20px 18px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.12)}
+  nav.mainnav.open{display:flex}
+  nav.mainnav a{padding:12px 8px}
+  .burger{display:block}
+}
+@media (max-width:560px){
+  body{word-break:normal;overflow-wrap:anywhere}
+  h2{font-size:32px}
+  .hero h1{font-size:40px}
+  .hero p.sub{font-size:23px}
+  .func-grid,.steps3,.tool-grid,.safe-grid{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .sim{padding:24px}
+  .sim-stage{padding:22px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head-in">
+    <a class="brand" id="brandTop" href="#">Zoom<b>新手</b>說明書</a>
+    <button class="burger" id="burger" type="button" aria-label="開啟選單">☰ 選單</button>
+    <nav class="mainnav" id="mainNav" aria-label="主選單">
+      <a href="#what">Zoom 是什麼</a>
+      <a href="#steps">下載三步驟</a>
+      <a href="#desktop">電腦下載</a>
+      <a href="#mobile">手機下載</a>
+      <a href="#join">加入會議</a>
+      <a href="#buttons">會議按鈕</a>
+      <a href="#faq">常見問題</a>
+      <a href="#safety">安全提醒</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- 首屏 -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">給第一次用視訊軟體的你</span>
+      <h1>第一次用 <span class="hl">Zoom</span>？<br>三分鐘就上手</h1>
+      <p class="sub">不用學電腦，點三下就能跟大家見面。這頁一步一步帶你走，照著做就好。</p>
+      <div class="hero-btns">
+        <a class="btn blue" href="#what">開始學</a>
+        <a class="btn gold" href="#devicePick">選你的裝置</a>
+      </div>
+      <div class="steps-mini">
+        <span>1 選裝置</span><span>2 點官方連結</span><span>3 裝好進會議</span>
+      </div>
+    </div>
+    <figure>
+      <img src="images/IMG-001.webp" alt="一位女士在家裡對著筆電揮手，和畫面裡的四位朋友視訊見面">
+      <figcaption>在家裡打開筆電，就能和大家面對面聊天。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 跑馬燈 -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>視訊見面</span><span>聲音對話</span><span>螢幕分享</span><span>聊天打字</span><span>錄影回看</span><span>白板畫圖</span><span>不用註冊也能加入</span><span>參加會議免費</span>
+    </div>
+  </div>
+</div>
+
+<!-- Zoom 是什麼 -->
+<section id="what">
+  <div class="wrap">
+    <span class="kicker">第一步：先認識它</span>
+    <h2>Zoom 是什麼？</h2>
+    <p class="lead">Zoom 是一套視訊會議軟體，全世界很多公司、學校、社團都在用它開會、上課、聊天。電腦、手機、平板都能裝，人在不同地方，打開畫面就能像坐在同一間教室一樣說話。</p>
+    <div class="func-grid">
+      <div class="func reveal"><div class="ic">📹</div><h3>視訊見面</h3><p>打開鏡頭，彼此看得到臉，講話就像面對面。</p></div>
+      <div class="func reveal"><div class="ic">🎙️</div><h3>聲音對話</h3><p>用麥克風說話，大家都聽得到，不用打電話。</p></div>
+      <div class="func reveal"><div class="ic">🖥️</div><h3>螢幕分享</h3><p>把自己的畫面分享給大家，簡報、照片一起看。</p></div>
+      <div class="func reveal"><div class="ic">💬</div><h3>聊天打字</h3><p>不想開口時，打字也能傳訊息給大家。</p></div>
+      <div class="func reveal"><div class="ic">⏺️</div><h3>錄影回看</h3><p>會議可以錄下來，結束後再看一次，不怕漏聽。</p></div>
+      <div class="func reveal"><div class="ic">✏️</div><h3>白板畫圖</h3><p>像在白板上寫字畫圖，一起討論、一起畫重點。</p></div>
+    </div>
+
+    <div class="device" id="devicePick">
+      <h3>先選你的裝置，看看怎麼下載</h3>
+      <p>點一下你手邊的裝置，下面會告訴你去哪裡下載。</p>
+      <div class="dev-btns" role="group" aria-label="選擇裝置">
+        <button class="dev-btn on" type="button" data-dev="win">Windows 電腦</button>
+        <button class="dev-btn" type="button" data-dev="mac">Mac 電腦</button>
+        <button class="dev-btn" type="button" data-dev="iphone">iPhone</button>
+        <button class="dev-btn" type="button" data-dev="ipad">iPad</button>
+        <button class="dev-btn" type="button" data-dev="android">Android 手機</button>
+      </div>
+      <div class="dev-panel" id="devPanel">
+        <p id="devText">Windows 電腦：打開瀏覽器，到 Zoom 官方下載中心，點 Download 下載安裝檔，點開照畫面按下去就好。</p>
+        <a class="btn blue" id="devLink" href="https://zoom.us/download" target="_blank" rel="noopener">去官方下載中心</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 下載三步驟 -->
+<section id="steps" style="background:#fff">
+  <div class="wrap">
+    <span class="kicker">第二步：下載只要三步</span>
+    <h2>下載三步驟，照著做就好</h2>
+    <div class="steps3">
+      <div class="step-card reveal"><span class="step-no">1</span><h3>選裝置</h3><p>先看你用的是電腦、手機還是平板，上面那一區點一下就知道。</p></div>
+      <div class="step-card reveal"><span class="step-no">2</span><h3>點官方連結</h3><p>只點這頁給的官方連結，不要點別人傳來的奇怪安裝檔。</p></div>
+      <div class="step-card reveal"><span class="step-no">3</span><h3>安裝並允許</h3><p>裝好之後，跳出問你要不要用麥克風和鏡頭時，點「允許」。</p></div>
+    </div>
+    <figure class="big">
+      <img src="images/IMG-002.webp" alt="筆電、平板、手機三種裝置同時顯示視訊畫面，家人在畫面裡笑著打招呼">
+      <figcaption>電腦、平板、手機都能用 Zoom，選一種你最順手的就好。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 電腦版下載 -->
+<section id="desktop">
+  <div class="wrap">
+    <span class="kicker">電腦版</span>
+    <h2>電腦怎麼下載？</h2>
+    <p class="lead">Windows 電腦和 Mac 電腦都一樣，先到官方下載中心，點 Download，檔案下載好之後點開安裝。</p>
+    <div class="dl-grid">
+      <div>
+        <ol class="bigsteps">
+          <li>打開瀏覽器，到 <b>https://zoom.us/download</b></li>
+          <li>找到 <b>Zoom Workplace</b>，點 <b>Download</b> 下載</li>
+          <li>Windows：點開下載好的 <b>ZoomInstaller.exe</b>；Mac：點開 <b>Zoom.pkg</b>（或 zoomusInstallerFull.pkg）</li>
+          <li>照畫面按「繼續」或「安裝」，等它裝好就完成</li>
+        </ol>
+        <div class="note"><b>Mac 要注意：</b>下載中心會分 Apple Silicon 和 Intel 兩種，按自己的晶片選。不確定自己的 Mac 是哪一種，就選第一個。</div>
+        <div class="dl-links">
+          <a class="btn blue" href="https://zoom.us/download" target="_blank" rel="noopener">去官方下載中心</a>
+        </div>
+      </div>
+      <figure>
+        <img src="images/IMG-005.webp" alt="Zoom 官方下載中心畫面，上方寫著 Download Center，下方有 Download 按鈕">
+        <figcaption>Zoom 官方下載中心畫面，進去就看到 Download 按鈕。</figcaption>
+      </figure>
+    </div>
+    <div class="note" style="margin-top:28px"><b>只從 zoom.us 官方下載。</b>不要點來路不明的安裝檔，也不要從搜尋結果裡隨便挑一個寫著 Zoom 的網站下載。</div>
+  </div>
+</section>
+
+<!-- 手機平板下載 -->
+<section id="mobile" style="background:#fff">
+  <div class="wrap">
+    <span class="kicker">手機和平板</span>
+    <h2>手機、平板怎麼下載？</h2>
+    <p class="lead">手機和平板不用去網站，直接到手機裡的商店下載，認明發行商是 Zoom Communications, Inc. 就對了。</p>
+    <div class="dl-grid">
+      <div>
+        <ol class="bigsteps">
+          <li><b>iPhone、iPad：</b>打開 App Store，搜尋「Zoom Workplace」，認明發行商是 Zoom Communications, Inc.，點「取得」</li>
+          <li><b>Android 手機：</b>打開 Google Play，搜尋「Zoom Workplace」，點「安裝」</li>
+          <li>裝好之後，桌面會出現 Zoom 的圖示，點開就能用</li>
+        </ol>
+        <div class="dl-links">
+          <a class="store-btn apple" href="https://apps.apple.com/us/app/id546505307" target="_blank" rel="noopener">App Store 下載</a>
+          <a class="store-btn google" href="https://play.google.com/store/apps/details?id=us.zoom.videomeetings" target="_blank" rel="noopener">Google Play 下載</a>
+        </div>
+      </div>
+      <figure>
+        <img src="images/IMG-003.webp" alt="一位長輩拿著平板，和畫面裡的三個孩子揮手視訊">
+        <figcaption>平板螢幕大、字也大，長輩用平板參加視訊最輕鬆。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 加入會議模擬器 -->
+<section id="join">
+  <div class="wrap">
+    <span class="kicker">第三步：進會議</span>
+    <h2>第一次加入會議，跟著按一遍</h2>
+    <p class="lead">下面這個小練習，按「下一步」走一遍，真的開會時就不會手忙腳亂。沒有帳號也能加入，不用先註冊。</p>
+    <div class="sim">
+      <h3>加入會議模擬器</h3>
+      <div class="sim-stage">
+        <div class="s-no" id="simNo">第 1 步／共 5 步</div>
+        <h4 id="simTitle">點會議連結，或輸入會議號碼</h4>
+        <p id="simText">朋友傳來的會議連結，點一下就會打開 Zoom；如果只有一串數字，就打開 Zoom，點「加入」，把數字輸進去。</p>
+      </div>
+      <div class="sim-ctrl">
+        <button class="btn gold" id="simPrev" type="button" disabled>上一步</button>
+        <button class="btn blue" id="simNext" type="button">下一步</button>
+        <div class="sim-dots" id="simDots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="sim-finish" id="simFinish">恭喜，你已經走完加入會議的全部步驟，真的開會時就照這樣做。</div>
+    </div>
+    <figure class="big">
+      <img src="images/IMG-004.webp" alt="視訊畫面裡一位女士笑著打招呼，下方有麥克風和攝影機兩個圓形按鈕">
+      <figcaption>進到會議之後，下方會看到麥克風和攝影機按鈕，下一區教你怎麼用。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 會議按鈕 -->
+<section id="buttons" style="background:#fff">
+  <div class="wrap">
+    <span class="kicker">開會時會用到的</span>
+    <h2>會議中六個按鈕，點一點就懂</h2>
+    <p class="lead">每張卡點一下，就會告訴你這個按鈕是做什麼的。記住最常用的兩個就好：麥克風和攝影機。</p>
+    <div class="tool-grid">
+      <button class="tool reveal" type="button"><div class="tic">🎙️</div><h3>麥克風</h3><p>說話用的開關</p><div class="tip">點一下靜音，別人就聽不到你；再點一下，就恢復說話。上面出現一條斜線，就是靜音了。</div></button>
+      <button class="tool reveal" type="button"><div class="tic">📹</div><h3>攝影機</h3><p>鏡頭的開關</p><div class="tip">點一下關掉鏡頭，別人就看不到你；再點一下，畫面就回來了。</div></button>
+      <button class="tool reveal" type="button"><div class="tic">🖥️</div><h3>分享螢幕</h3><p>把畫面給大家看</p><div class="tip">想給大家看簡報或照片時點它，選好要分享的畫面，點「分享」。</div></button>
+      <button class="tool reveal" type="button"><div class="tic">✋</div><h3>舉手</h3><p>我想發言</p><div class="tip">想講話又不想打斷別人時點它，主持人會看到你舉手。講完再點一次放下。</div></button>
+      <button class="tool reveal" type="button"><div class="tic">💬</div><h3>聊天</h3><p>打字傳訊息</p><div class="tip">點開之後可以打字，訊息會出現在聊天室，大家都看得到。</div></button>
+      <button class="tool reveal" type="button"><div class="tic">🚪</div><h3>離開</h3><p>會議結束就點它</p><div class="tip">開完會點「離開」，就回到 Zoom 的主畫面了。不用擔心按錯，隨時可以再加入。</div></button>
+    </div>
+  </div>
+</section>
+
+<!-- 常見問題 -->
+<section id="faq">
+  <div class="wrap">
+    <span class="kicker">卡住的時候看這裡</span>
+    <h2>常見問題</h2>
+    <p class="lead">點問題，答案就會展開。</p>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button">不用下載也能參加嗎？<span class="plus">＋</span></button>
+        <div class="faq-a">可以。點會議連結之後，選「用瀏覽器加入」就能參加。不過裝 App 比較穩，畫面和聲音都比較順。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">要錢嗎？<span class="plus">＋</span></button>
+        <div class="faq-a">下載免費，參加別人開的會議也免費。自己開會、時間比較長的時候，才會碰到付費方案，一般參加不需要花錢。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">聽不到聲音怎麼辦？<span class="plus">＋</span></button>
+        <div class="faq-a">先檢查喇叭的音量有沒有開，再點左下角麥克風旁邊的小箭頭，選正確的喇叭。如果還是沒有聲音，把耳機拔掉重插一次試試看。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">別人看不到我怎麼辦？<span class="plus">＋</span></button>
+        <div class="faq-a">點左下角攝影機圖示，把鏡頭打開；再檢查鏡頭前面有沒有被貼住、被蓋住，或是筆電的鏡頭開關有沒有關掉。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">忘記關麥克風怎麼辦？<span class="plus">＋</span></button>
+        <div class="faq-a">點一下麥克風圖示就靜音了，別人立刻聽不到你。不講話的時候，先把麥克風關起來，是個好習慣。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 安全提醒 -->
+<section id="safety" style="background:#fff">
+  <div class="wrap">
+    <span class="kicker">最後，三件事要記住</span>
+    <h2>安全提醒</h2>
+    <div class="safe-grid">
+      <div class="safe reveal"><h3>只從官方下載</h3><p>Zoom 只從 zoom.us、App Store、Google Play 下載，別的地方給的安裝檔不要碰。</p></div>
+      <div class="safe reveal"><h3>連結只點認識的人給的</h3><p>會議連結只點認識的人傳來的，不認識的人傳的連結不要點。</p></div>
+      <div class="safe reveal"><h3>不要把連結貼到公開的地方</h3><p>會議連結不要貼到公開的社群或群組，陌生人點進來會打擾大家開會。</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<nav class="dots" id="dotsNav" aria-label="段落導覽">
+  <a href="#top" data-sec="top" aria-label="首屏"></a>
+  <a href="#what" data-sec="what" aria-label="Zoom 是什麼"></a>
+  <a href="#steps" data-sec="steps" aria-label="下載三步驟"></a>
+  <a href="#desktop" data-sec="desktop" aria-label="電腦下載"></a>
+  <a href="#mobile" data-sec="mobile" aria-label="手機下載"></a>
+  <a href="#join" data-sec="join" aria-label="加入會議"></a>
+  <a href="#buttons" data-sec="buttons" aria-label="會議按鈕"></a>
+  <a href="#faq" data-sec="faq" aria-label="常見問題"></a>
+  <a href="#safety" data-sec="safety" aria-label="安全提醒"></a>
+</nav>
+
+<footer>
+  <p>本網頁由 MUSE AI 製作</p>
+  <p>出品人 <a href="https://www.bymyway.com/">大樹教練</a></p>
+  <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/">榮樹下</a></p>
+  <p><a href="https://event.bymyway.com/curated/skyteam/">顧問師天團・人才軍火庫</a></p>
+</footer>
+
+<script>
+/* 表頭回頂 */
+document.getElementById('brandTop').addEventListener('click', function (e) {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  setTimeout(function () { if (window.scrollY > 2) window.scrollTo({ top: 0, behavior: 'instant' }); }, 700);
+});
+/* 漢堡選單 */
+var burger = document.getElementById('burger'), nav = document.getElementById('mainNav');
+burger.addEventListener('click', function () { nav.classList.toggle('open'); });
+nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); }); });
+/* 跑馬燈複製一份做無縫接軌 */
+var mt = document.getElementById('marqueeTrack');
+mt.innerHTML += mt.innerHTML;
+/* 裝置選擇器 */
+var DEV = {
+  win: { t: 'Windows 電腦：打開瀏覽器，到 Zoom 官方下載中心，點 Download 下載安裝檔，點開照畫面按下去就好。', l: 'https://zoom.us/download', b: '去官方下載中心' },
+  mac: { t: 'Mac 電腦：到 Zoom 官方下載中心，Apple Silicon 和 Intel 各有一個下載按鈕，按自己的晶片選，不確定就選第一個。', l: 'https://zoom.us/download', b: '去官方下載中心' },
+  iphone: { t: 'iPhone：打開 App Store，搜尋「Zoom Workplace」，認明發行商是 Zoom Communications, Inc.，點「取得」。', l: 'https://apps.apple.com/us/app/id546505307', b: '去 App Store' },
+  ipad: { t: 'iPad：打開 App Store，搜尋「Zoom Workplace」，認明發行商是 Zoom Communications, Inc.，點「取得」。', l: 'https://apps.apple.com/us/app/id546505307', b: '去 App Store' },
+  android: { t: 'Android 手機：打開 Google Play，搜尋「Zoom Workplace」，點「安裝」。', l: 'https://play.google.com/store/apps/details?id=us.zoom.videomeetings', b: '去 Google Play' }
+};
+var devText = document.getElementById('devText'), devLink = document.getElementById('devLink');
+document.querySelectorAll('.dev-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    document.querySelectorAll('.dev-btn').forEach(function (b) { b.classList.remove('on'); });
+    btn.classList.add('on');
+    var d = DEV[btn.getAttribute('data-dev')];
+    devText.textContent = d.t;
+    devLink.href = d.l;
+    devLink.textContent = d.b;
+  });
+});
+/* 加入會議模擬器 */
+var STEPS = [
+  { t: '點會議連結，或輸入會議號碼', x: '朋友傳來的會議連結，點一下就會打開 Zoom；如果只有一串數字，就打開 Zoom，點「加入」，把數字輸進去。' },
+  { t: '點「加入」', x: '畫面出現加入會議的按鈕，點下去，Zoom 會帶你進到下一步。' },
+  { t: '輸入自己的名字', x: '打上自己的名字，讓大家知道你是誰。名字打錯沒關係，進去之後還可以改。' },
+  { t: '允許使用麥克風與攝影機', x: '畫面問你可不可以用麥克風和鏡頭時，點「允許」。這樣大家才聽得到你、看得到你。' },
+  { t: '進到會議，跟大家打招呼', x: '看到大家的畫面，就代表你成功加入了。先揮揮手、打聲招呼，開會就是這麼簡單。' }
+];
+var cur = 0;
+var simNo = document.getElementById('simNo'), simTitle = document.getElementById('simTitle'), simText = document.getElementById('simText'),
+    simPrev = document.getElementById('simPrev'), simNext = document.getElementById('simNext'),
+    simDots = document.getElementById('simDots').children, simFinish = document.getElementById('simFinish');
+function renderSim() {
+  simNo.textContent = '第 ' + (cur + 1) + ' 步／共 5 步';
+  simTitle.textContent = STEPS[cur].t;
+  simText.textContent = STEPS[cur].x;
+  simPrev.disabled = cur === 0;
+  simNext.textContent = cur === STEPS.length - 1 ? '重新走一遍' : '下一步';
+  for (var i = 0; i < simDots.length; i++) simDots[i].classList.toggle('on', i === cur);
+  simFinish.style.display = cur === STEPS.length - 1 ? 'block' : 'none';
+}
+simNext.addEventListener('click', function () { cur = (cur + 1) % STEPS.length; renderSim(); });
+simPrev.addEventListener('click', function () { if (cur > 0) { cur--; renderSim(); } });
+renderSim();
+/* 會議按鈕卡 */
+document.querySelectorAll('.tool').forEach(function (card) {
+  card.addEventListener('click', function () { card.classList.toggle('open'); });
+});
+/* FAQ 手風琴 */
+document.querySelectorAll('.faq-q').forEach(function (q) {
+  q.addEventListener('click', function () { q.parentElement.classList.toggle('open'); });
+});
+/* 段落導覽圓點 */
+var dotLinks = document.querySelectorAll('#dotsNav a');
+var secIds = ['top', 'what', 'steps', 'desktop', 'mobile', 'join', 'buttons', 'faq', 'safety'];
+function onScroll() {
+  var y = window.scrollY + 200, current = 'top';
+  secIds.forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el && el.offsetTop <= y) current = id;
+  });
+  dotLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-sec') === current); });
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+/* 文字升起 */
+document.querySelectorAll('.reveal').forEach(function (el) {
+  el.style.opacity = '0'; el.style.transform = 'translateY(26px)';
+});
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+</script>
+<script>
+(function () {
+  var PAT = /(?:全球|全台|全國|亞洲|亞太)?第\s?\d+\s?(?:名|屆|期|位|次|梯)|(?:\d+\s?(?:金|銀|銅|佳作|優選|入選)\s?){2,}|\d[\d,.]*\s?(?:年代|年|月|日|位|名|家|張|間|屆|號|歲|萬|億|元|分鐘|小時|天|週|%|％|公里|公尺|個|項|場|次|人|件|本|部|座|所|期|堂|梯|席|樓|段|巷|弄)|[（(][^（）()]{1,12}[）)]|《[^《》]{1,16}》|「[^「」]{1,10}」|[A-Za-z][A-Za-z0-9.&'’\-]*(?:\s[A-Za-z0-9][A-Za-z0-9.&'’\-]*){0,3}/g;
+  var SKIP = 'script,style,noscript,textarea,input,select,code,pre,.nw,[data-no-nw]';
+  function wrapText(node) {
+    var t = node.nodeValue; PAT.lastIndex = 0; if (!PAT.test(t)) return; PAT.lastIndex = 0;
+    var f = document.createDocumentFragment(), last = 0, m;
+    while ((m = PAT.exec(t))) {
+      if (m[0].length < 2) continue;
+      f.appendChild(document.createTextNode(t.slice(last, m.index)));
+      var s = document.createElement('span'); s.className = 'nw'; s.textContent = m[0]; f.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    f.appendChild(document.createTextNode(t.slice(last)));
+    node.parentNode.replaceChild(f, node);
+  }
+  var root = document.querySelector('main') || document.body, list = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
+  while ((n = w.nextNode())) if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) list.push(n);
+  list.forEach(wrapText);
+  root.querySelectorAll('p,li,h1,h2,h3,h4,figcaption,dd,blockquote').forEach(function (el) {
+    if (el.closest(SKIP) || el.textContent.trim().length < 10) return;
+    var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), lastNode = null, x;
+    while ((x = tw.nextNode())) if (x.nodeValue.trim() && !x.parentElement.closest('.nw')) lastNode = x;
+    if (!lastNode) return;
+    var v = lastNode.nodeValue.replace(/\s+$/, ''), k = /[，。、；：！？」』）]$/.test(v) ? 5 : 4;
+    if (v.length <= k) return;
+    var s = document.createElement('span'); s.className = 'nw'; s.textContent = v.slice(-k);
+    lastNode.nodeValue = v.slice(0, -k); lastNode.parentNode.insertBefore(s, lastNode.nextSibling);
+  });
+})();
+</script>
+</body>
+</html>

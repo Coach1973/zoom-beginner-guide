@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoom 新手說明書｜出圖清單</title>
+<style>
+body{font-family:"Noto Sans TC",sans-serif;font-size:20px;line-height:1.7;color:#1c2733;max-width:900px;margin:0 auto;padding:32px 20px}
+h1{font-size:32px}
+h2{font-size:24px;margin-top:32px}
+.prompt{background:#f2f6fb;border:1px solid #dbe6f2;border-radius:12px;padding:18px 20px;margin:12px 0;white-space:pre-wrap;word-break:break-word}
+button{font-size:20px;padding:10px 20px;border-radius:10px;border:0;background:#0b5cff;color:#fff;cursor:pointer}
+.note{background:#fff4d6;border-radius:10px;padding:16px 20px}
+</style>
+</head>
+<body>
+<h1>Zoom 新手說明書｜出圖清單</h1>
+<p>本頁是出圖指令清單，共 4 張 AI 水彩插畫。IMG-005 是實景截圖，不列出圖指令。</p>
+<button type="button" onclick="copyAll()">複製全部</button>
+
+<h2>IMG-001｜首屏主視覺（3:2）</h2>
+<div class="prompt" id="p1">Warm bright watercolor illustration, a woman at home waving at her laptop screen during a video call, four smiling friends in the laptop window, sunny living room with plants and a cup of tea on the wooden table, cozy and welcoming mood, no text, no words, no letters</div>
+<button type="button" onclick="copyOne('p1')">複製這條</button>
+
+<h2>IMG-002｜三種裝置（3:2）</h2>
+<div class="prompt" id="p2">Warm bright watercolor illustration, a laptop, a tablet and a smartphone standing side by side on a wooden table, each screen showing smiling people on a video call, soft daylight, friendly and clear mood, no text, no words, no letters</div>
+<button type="button" onclick="copyOne('p2')">複製這條</button>
+
+<h2>IMG-003｜平板視訊（3:2）</h2>
+<div class="prompt" id="p3">Warm bright watercolor illustration, a smiling elderly grandmother holding a tablet, three grandchildren waving from the tablet screen, cozy living room with tea and cookies on the table, warm family mood, no text, no words, no letters</div>
+<button type="button" onclick="copyOne('p3')">複製這條</button>
+
+<h2>IMG-004｜會議畫面（16:9）</h2>
+<div class="prompt" id="p4">Warm bright watercolor illustration, a video call window showing a smiling woman, with two large round buttons below the window, one microphone button and one camera button, bright and simple composition, no text, no words, no letters</div>
+<button type="button" onclick="copyOne('p4')">複製這條</button>
+
+<h2>IMG-005｜下載中心實景截圖</h2>
+<div class="note">實景截圖，來源是 Zoom 官方下載中心畫面，沒有出圖指令。圖說：「Zoom 官方下載中心畫面，進去就看到 Download 按鈕」。</div>
+
+<script>
+function copyOne(id){ navigator.clipboard.writeText(document.getElementById(id).textContent); }
+function copyAll(){
+  var t = [];
+  ['p1','p2','p3','p4'].forEach(function(id){ t.push(document.getElementById(id).textContent); });
+  navigator.clipboard.writeText(t.join('\n\n'));
+}
+</script>
+</body>
+</html>

@@ -174,6 +174,7 @@ footer a{color:#9fc2ff}
       <a href="#buttons">會議按鈕</a>
       <a href="#faq">常見問題</a>
       <a href="#safety">安全提醒</a>
+      <a href="#security">資安說明</a>
     </nav>
   </div>
 </header>
@@ -401,6 +402,22 @@ footer a{color:#9fc2ff}
     </div>
   </div>
 </section>
+
+<!-- 資安說明 -->
+<section id="security" style="background:#fff">
+  <div class="wrap">
+    <span class="kicker">大家都很關注的事</span>
+    <h2>關於資安，先把話說清楚</h2>
+    <p>大家都很關注資安，尤其是有紅色資本的企業。我們想提出來讓大家參考的觀念，這些在公開網路都可以搜尋得到。</p>
+    <ol class="bigsteps">
+      <li><b>「老闆是中國籍」這個說法不準。</b>創辦人袁征出生於中國，但他是美籍華人、美國公民；Zoom 是美國上市公司，總部在加州聖荷西。評斷一家公司，該看它在哪裡註冊、受哪國法律管、通過哪些認證，不是看創辦人長什麼樣子。</li>
+      <li><b>沒有任何一家公司敢保證資安百分之百安全，Zoom 也一樣。</b>最厲害的公司都還是會被駭客入侵，重點不是有沒有保證，而是出問題時有沒有人管、有沒有改。</li>
+      <li><b>Zoom 是美國上市公司，總部在加州聖荷西，受美國法律監管。</b>2020 年它的加密說法出過問題，美國聯邦貿易委員會（FTC）真的介入處理，Zoom 和解之後補強了安全措施。現在會議預設用 AES 256 位元加密，也可以另外開啟端到端加密，通過 SOC 2、ISO 27001 這些國際認證。</li>
+      <li><b>資料怎麼處理，Zoom 的隱私政策寫得很清楚：</b>不出售個人資料，沒有你的同意，不拿你的會議聲音、影像和聊天內容去訓練 AI。參加會議不用交身分證、不用留敏感資料，名字寫你想讓大家看到的名字就好。</li>
+      <li><b>台灣的公務機關有特別規定：</b>2020 年 4 月行政院通函，公務機關開會不應使用有資安疑慮的產品，例如 Zoom，學校也同步禁用。如果你是公務人員、這場是公務性質的會議，請用你機關核可的軟體參加；如果是你自己私人時間來學習，規定沒有禁止。</li>
+    </ol>
+  </div>
+</section>
 </main>
 
 <nav class="dots" id="dotsNav" aria-label="段落導覽">
@@ -413,6 +430,7 @@ footer a{color:#9fc2ff}
   <a href="#buttons" data-sec="buttons" aria-label="會議按鈕"></a>
   <a href="#faq" data-sec="faq" aria-label="常見問題"></a>
   <a href="#safety" data-sec="safety" aria-label="安全提醒"></a>
+  <a href="#security" data-sec="security" aria-label="資安說明"></a>
 </nav>
 
 <footer>
@@ -489,7 +507,7 @@ document.querySelectorAll('.faq-q').forEach(function (q) {
 });
 /* 段落導覽圓點 */
 var dotLinks = document.querySelectorAll('#dotsNav a');
-var secIds = ['top', 'what', 'steps', 'desktop', 'mobile', 'join', 'buttons', 'faq', 'safety'];
+var secIds = ['top', 'what', 'steps', 'desktop', 'mobile', 'join', 'buttons', 'faq', 'safety', 'security'];
 function onScroll() {
   var y = window.scrollY + 200, current = 'top';
   secIds.forEach(function (id) {
